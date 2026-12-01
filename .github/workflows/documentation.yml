@@ -32,7 +32,7 @@ jobs:
       - name: Install helm-docs package
         env:
           HELM_DOCS_URL: https://github.com/norwoodj/helm-docs/releases/download
-          HELM_DOCS_VERSION: 1.14.2
+          HELM_DOCS_VERSION: 1.15.1
         uses: actions/github-script@v7
         with:
           script: |
